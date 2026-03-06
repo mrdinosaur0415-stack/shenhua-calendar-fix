@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shenhua Fans Calendar Pro//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shanghai Shenhua Fan Calendar 2026
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:a1c833e1-e040-44b3-8b7e-c26b7263104c@shenhua.calendar
+SUMMARY:⚽ Shanghai Shenhua vs Dalian Yingbo
+DTSTART:20260307T170000
+DTEND:20260307T190000
+LOCATION:Shanghai Stadium, Shanghai
+DESCRIPTION:Match location: Shanghai Stadium, Shanghai\nMap: https://maps.apple.com/?q=Shanghai%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efba319e-c602-40c9-b884-da6d74530197@shenhua.calendar
+SUMMARY:⚽ Zhejiang vs Shanghai Shenhua
+DTSTART:20260314T153000
+DTEND:20260314T173000
+LOCATION:Hangzhou Sports Center Stadium, Hangzhou
+DESCRIPTION:Match location: Hangzhou Sports Center Stadium, Hangzhou\nMap: https://maps.apple.com/?q=Hangzhou%20Sports%20Center%20Stadium%2C%20Hangzhou
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:97690d39-d72d-499e-9fde-5f243821d77d@shenhua.calendar
+SUMMARY:⚽ Beijing Guoan vs Shanghai Shenhua
+DTSTART:20260321T153000
+DTEND:20260321T173000
+LOCATION:Beijing Workers Stadium, Beijing
+DESCRIPTION:Match location: Beijing Workers Stadium, Beijing\nMap: https://maps.apple.com/?q=Beijing%20Workers%20Stadium%2C%20Beijing
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69b03a00-6a86-462c-923f-e8b123db4103@shenhua.calendar
+SUMMARY:⚽ Tianjin Jinmen Tiger vs Shanghai Shenhua
+DTSTART:20260405T193500
+DTEND:20260405T213500
+LOCATION:Tianjin Olympic Center Stadium, Tianjin
+DESCRIPTION:Match location: Tianjin Olympic Center Stadium, Tianjin\nMap: https://maps.apple.com/?q=Tianjin%20Olympic%20Center%20Stadium%2C%20Tianjin
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cc5d4c8-4684-4cbb-87f4-ae141c2e3b26@shenhua.calendar
+SUMMARY:🔥 Shanghai Derby: Shanghai Shenhua vs Shanghai Port
+DTSTART:20260411T193500
+DTEND:20260411T213500
+LOCATION:Shanghai Stadium, Shanghai
+DESCRIPTION:Match location: Shanghai Stadium, Shanghai\nMap: https://maps.apple.com/?q=Shanghai%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f02a14ca-6731-4d75-90b3-df44a63776b2@shenhua.calendar
+SUMMARY:⚽ Shanghai Shenhua vs Chengdu Rongcheng
+DTSTART:20260501T200000
+DTEND:20260501T220000
+LOCATION:Shanghai Stadium, Shanghai
+DESCRIPTION:Match location: Shanghai Stadium, Shanghai\nMap: https://maps.apple.com/?q=Shanghai%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b286a94e-e1e7-447e-8cf1-0a3a4e7410d1@shenhua.calendar
+SUMMARY:⚽ Shandong Taishan vs Shanghai Shenhua
+DTSTART:20260505T193500
+DTEND:20260505T213500
+LOCATION:Jinan Olympic Sports Center Stadium, Jinan
+DESCRIPTION:Match location: Jinan Olympic Sports Center Stadium, Jinan\nMap: https://maps.apple.com/?q=Jinan%20Olympic%20Sports%20Center%20Stadium%2C%20Jinan
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea69ae32-dce9-4bde-a982-818368588ff5@shenhua.calendar
+SUMMARY:🔥 Shanghai Derby: Shanghai Port vs Shanghai Shenhua
+DTSTART:20260725T193500
+DTEND:20260725T213500
+LOCATION:Pudong Football Stadium, Shanghai
+DESCRIPTION:Match location: Pudong Football Stadium, Shanghai\nMap: https://maps.apple.com/?q=Pudong%20Football%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94739d67-6b79-42f0-a65a-1d06a2376768@shenhua.calendar
+SUMMARY:⚽ Shanghai Shenhua vs Beijing Guoan
+DTSTART:20260920T193500
+DTEND:20260920T213500
+LOCATION:Shanghai Stadium, Shanghai
+DESCRIPTION:Match location: Shanghai Stadium, Shanghai\nMap: https://maps.apple.com/?q=Shanghai%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1582ad83-7732-418a-b133-8d0808c5df91@shenhua.calendar
+SUMMARY:⚽ Shanghai Shenhua vs Qingdao West Coast
+DTSTART:20261108T153000
+DTEND:20261108T173000
+LOCATION:Shanghai Stadium, Shanghai
+DESCRIPTION:Match location: Shanghai Stadium, Shanghai\nMap: https://maps.apple.com/?q=Shanghai%20Stadium%2C%20Shanghai
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Shanghai Shenhua match starts in 2 hours
+END:VALARM
+END:VEVENT
+END:VCALENDAR
